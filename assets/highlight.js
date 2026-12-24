@@ -9,7 +9,9 @@
     'insert into values update set delete create table alter add drop column index unique primary key foreign references constraint default ' +
     'check as distinct union all case when then else end exists asc desc begin commit rollback transaction for with returning cascade ' +
     'serial bigserial varchar text integer int bigint boolean timestamp timestamptz date numeric decimal uuid jsonb if view sequence ' +
-    'concurrently using lock nowait skip locked true false').split(' ');
+    'concurrently using lock nowait skip locked true false over partition filter recursive lateral conflict do nothing intersect except ' +
+    'explain analyze savepoint release isolation level committed repeatable serializable truncate rename schema generated always identity ' +
+    'smallint real interval nulls grant revoke materialized coalesce').split(' ');
   const DOCKER_KW = 'FROM RUN CMD LABEL EXPOSE ENV ADD COPY ENTRYPOINT VOLUME USER WORKDIR ARG ONBUILD STOPSIGNAL HEALTHCHECK SHELL AS';
 
   // each language: { flags, rules: [[class, regexSource], ...] }  — regex sources must not contain capture groups.

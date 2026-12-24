@@ -79,9 +79,9 @@
     const main = $('#main'); main.className = 'main no-toc wide';
     main.innerHTML = `<div class="article home">
       <section class="hero">
-        <h1>Learn Java &amp; Spring Boot <em>the simple way.</em></h1>
+        <h1>Learn Java, Spring Boot &amp; SQL <em>the simple way.</em></h1>
         <p>Every topic starts with <b>why you need it</b>, explains it in plain words, then walks through the edge cases and gotchas that trip people up in real projects and interviews.</p>
-        <div class="cta"><a class="btn primary" href="#/java">Start with Core Java</a><a class="btn" href="#/spring">Jump to Spring Boot</a><button class="btn" id="homeSearch" type="button">Search everything</button></div>
+        <div class="cta"><a class="btn primary" href="#/java">Start with Core Java</a><a class="btn" href="#/spring">Jump to Spring Boot</a><a class="btn" href="#/sql">Learn SQL</a><button class="btn" id="homeSearch" type="button">Search everything</button></div>
       </section>
       ${lt ? `<div class="resume"><div class="t"><small>Continue where you left off</small><b>${esc(lt.title)}</b></div><a class="btn primary" href="#/${lt.key}">Resume</a></div>` : ''}
       <div class="stats">
@@ -101,7 +101,7 @@
         <div><b>Check yourself</b>Questions with hidden answers.</div>
       </div>
       <h2>Pick a path</h2>
-      <p class="sub">Core Java first if you are new. Spring Boot builds directly on it.</p>
+      <p class="sub">Core Java first if you are new. Spring Boot builds directly on it. SQL stands on its own — start it any time.</p>
       <div class="cards">${sections.map(s => {
         const p = secProgress(s.id);
         return `<div class="card" data-s="${s.id}"><h3><span>${esc(s.title)}</span></h3><p>${esc(s.tagline || '')}</p>

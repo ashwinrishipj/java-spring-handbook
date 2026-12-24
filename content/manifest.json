@@ -52,6 +52,21 @@
           "42-microservices-with-spring-cloud", "43-docker-and-deployment", "44-performance-and-virtual-threads",
           "45-common-errors-and-troubleshooting", "46-capstone-building-a-complete-api" ] }
       ]
+    },
+    {
+      "id": "sql",
+      "title": "SQL & PostgreSQL",
+      "tagline": "Store, query and protect data with plain SQL — explained simply, tested on real PostgreSQL.",
+      "groups": [
+        { "title": "1 · Getting Started", "topics": [
+          "01-what-is-a-database-and-sql", "02-setting-up-postgres-and-psql", "03-tables-and-data-types", "04-insert-update-delete" ] },
+        { "title": "2 · Asking Questions", "topics": [
+          "05-select-and-where", "06-order-by-limit-and-distinct", "07-aggregates-and-group-by", "08-joins", "09-subqueries-and-ctes" ] },
+        { "title": "3 · Good Design", "topics": [
+          "10-keys-and-constraints", "11-relationships-and-normalization" ] },
+        { "title": "4 · PostgreSQL in Practice", "topics": [
+          "12-indexes-and-explain", "13-transactions-and-isolation", "14-handy-postgres-features", "15-using-sql-from-java" ] }
+      ]
     }
   ]
 }
