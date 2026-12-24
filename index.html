@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Java &amp; Spring Boot Handbook</title>
+<meta name="description" content="Core Java and Spring Boot explained in simple words: why each concept exists, how it works, and every edge case that trips people up.">
+<script>
+  // set theme before paint to avoid a flash
+  (function () {
+    var t = localStorage.getItem('hb-theme');
+    if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+  })();
+</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-section="home">
+<header class="topbar">
+  <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open navigation"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  <a class="brand" href="#/"><span class="brand-mark">J</span><b>Java &amp; Spring Boot Handbook</b></a>
+  <nav class="tabs" id="tabs">
+    <a class="tab" data-tab="java" href="#/java">Core Java</a>
+    <a class="tab" data-tab="spring" href="#/spring">Spring Boot</a>
+  </nav>
+  <div class="spacer"></div>
+  <button class="search-btn" id="searchBtn" aria-label="Search">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <span>Search topics…</span><kbd>⌘K</kbd>
+  </button>
+  <button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+</header>
+
+<div class="layout">
+  <aside class="sidebar" id="sidebar" aria-label="Topics"></aside>
+  <main class="main" id="main"></main>
+</div>
+<div class="backdrop" id="backdrop"></div>
+
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-label="Search">
+  <div class="palette">
+    <input id="q" type="search" placeholder="Search topics, edge cases, keywords…" autocomplete="off" spellcheck="false">
+    <div class="results" id="results"></div>
+    <div class="palette-foot"><span>↑↓ navigate</span><span>↵ open</span><span>esc close</span></div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script src="assets/content.js"></script>
+<script src="assets/highlight.js"></script>
+<script src="assets/markdown.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+{
+  "title": "Java & Spring Boot Handbook",
+  "sections": [
+    {
+      "id": "java",
+      "title": "Core Java",
+      "tagline": "From “what is a JVM?” to concurrency and memory — one idea at a time.",
+      "groups": [
+        { "title": "1 · Getting Started", "topics": [
+          "01-what-is-java", "02-first-program-and-structure", "03-variables-and-data-types", "04-operators", "05-control-flow",
+          "06-arrays", "07-strings", "08-methods", "09-type-casting-and-wrapper-classes" ] },
+        { "title": "2 · Object-Oriented Programming", "topics": [
+          "10-classes-and-objects", "11-constructors-and-initialization", "12-static-keyword", "13-final-this-super",
+          "14-encapsulation-and-access-modifiers", "15-inheritance", "16-polymorphism", "17-abstraction-abstract-classes-interfaces",
+          "18-object-class-equals-hashcode-tostring", "19-inner-classes", "20-enums", "21-records-and-sealed-classes", "22-packages-and-imports" ] },
+        { "title": "3 · Exceptions", "topics": [
+          "23-exceptions-basics", "24-exceptions-edge-cases-and-best-practices" ] },
+        { "title": "4 · Generics & Collections", "topics": [
+          "25-generics", "26-collections-framework-overview", "27-list-arraylist-linkedlist", "28-set-hashset-linkedhashset-treeset",
+          "29-map-hashmap-and-friends", "30-queue-deque-and-stack", "31-comparable-comparator-iterator", "32-collections-utilities-and-complexity" ] },
+        { "title": "5 · Modern Java & Utilities", "topics": [
+          "33-lambdas-and-functional-interfaces", "34-streams-api", "35-optional", "36-date-and-time-api",
+          "37-file-io-nio-and-serialization", "38-bigdecimal-math-and-numbers", "39-regex-and-text-utilities" ] },
+        { "title": "6 · Concurrency, JVM & Tooling", "topics": [
+          "40-threads-basics", "41-synchronization-and-memory-model", "42-executors-and-completablefuture", "43-concurrent-collections-and-utilities",
+          "44-jvm-memory-and-garbage-collection", "45-reflection-and-annotations", "46-solid-and-design-patterns", "47-build-tools-maven-gradle" ] }
+      ]
+    },
+    {
+      "id": "spring",
+      "title": "Spring Boot",
+      "tagline": "Why Spring exists, how the “magic” really works, and how to build production-ready services.",
+      "groups": [
+        { "title": "1 · Foundations", "topics": [
+          "01-why-spring-and-spring-boot", "02-first-app-and-project-structure", "03-ioc-and-dependency-injection", "04-beans-and-stereotype-annotations",
+          "05-bean-scopes-and-lifecycle", "06-dependency-injection-edge-cases", "07-configuration-and-properties", "08-profiles-and-environments",
+          "09-auto-configuration-and-starters" ] },
+        { "title": "2 · Core Spring Features", "topics": [
+          "10-aop-aspect-oriented-programming", "11-application-events", "12-async-and-scheduling", "13-caching" ] },
+        { "title": "3 · Building Web APIs", "topics": [
+          "14-spring-mvc-basics", "15-request-handling", "16-responses-json-and-dtos", "17-validation", "18-exception-handling",
+          "19-filters-interceptors-and-cors", "20-rest-api-design-and-openapi", "21-calling-other-services-rest-clients",
+          "22-file-upload-and-download", "23-webflux-and-reactive", "24-realtime-sse-and-websockets" ] },
+        { "title": "4 · Data & Persistence", "topics": [
+          "25-jdbc-datasource-and-connection-pools", "26-jpa-and-hibernate-basics", "27-spring-data-jpa-repositories", "28-jpa-relationships",
+          "29-n-plus-one-and-jpa-performance", "30-transactions", "31-locking-optimistic-and-pessimistic", "32-database-migrations-flyway-liquibase",
+          "33-nosql-mongodb-and-redis" ] },
+        { "title": "5 · Security", "topics": [
+          "34-spring-security-basics", "35-jwt-and-stateless-authentication", "36-oauth2-and-method-security", "37-security-best-practices" ] },
+        { "title": "6 · Production-Ready", "topics": [
+          "38-actuator-and-monitoring", "39-logging", "40-testing-spring-boot-apps", "41-messaging-kafka-and-rabbitmq",
+          "42-microservices-with-spring-cloud", "43-docker-and-deployment", "44-performance-and-virtual-threads",
+          "45-common-errors-and-troubleshooting", "46-capstone-building-a-complete-api" ] }
+      ]
+    }
+  ]
+}
